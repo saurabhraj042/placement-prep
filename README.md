@@ -18,7 +18,7 @@ Linux OS
 
 [Object Oriented Programming](https://whimsical.com/object-oriented-programming-cheatsheet-by-love-babbar-YbSgLatbWQ4R5paV7EgqFw)
 
-[Computer Networks]()
+[Computer Networks](https://whimsical.com/networking-cheatsheet-by-love-babbar-FcLExFDezehhfsbDPfZDBv)
 
 ### 2. Leetcode:
 
